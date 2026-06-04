@@ -109,6 +109,20 @@ Recall was treated as an important metric because this is a medical prediction p
 | SVM | 0.9016 | 0.8438 | 0.9643 | 0.9000 | 0.9708 |
 | ANN | 0.8689 | 0.8125 | 0.9286 | 0.8667 | 0.9610 |
 
+## Model Comparison
+
+### Performance Comparison Chart
+
+The chart below compares all trained models using accuracy, precision, recall, F1 score, and ROC-AUC. It helps identify which model performed best across different evaluation metrics.
+
+![Model Performance Comparison](Images/model_comparison.png)
+
+### ROC Curve Comparison
+
+The ROC curve below compares the ability of each model to separate patients with heart disease from patients without heart disease. A higher ROC-AUC score means the model has better class separation.
+
+![ROC Curve Comparison](Images/roc_curve_comparison.png)
+
 ## Visualizations
 
 The notebook includes the following visualizations:
