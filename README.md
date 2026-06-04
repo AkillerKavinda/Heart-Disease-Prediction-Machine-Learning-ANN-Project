@@ -193,4 +193,4 @@ This project is for machine learning practice and should not be used as a real m
 
 **Akila Kavinda Herath**
 
-Built as part of my Artificial Intelligence and Machine Learning learning journey.
+Built as part of my university Artificial Intelligence and Machine Learning assignment.
